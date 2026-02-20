@@ -1,0 +1,13 @@
+langchain
+langgraph
+langchain_huggingface
+langchain_groq
+langchain_community
+langchain_core
+faiss-cpu
+streamlit
+python-dotenv
+pypdf
+bs4
+sentence-transformers
+pydantic
